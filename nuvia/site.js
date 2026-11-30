@@ -31,7 +31,6 @@ const questions=[
  ['Le risposte agli ospiti sono automatiche?','La struttura compila e attiva le risposte su check-in/out, colazione, Wi-Fi, parcheggio, animali e reception. La chat risponde alle domande pubblicate o riconosciute; le altre richieste restano alla reception.'],
  ['Sono inclusi i collegamenti automatici ai portali?','Il piano attuale non include la sincronizzazione automatica con Booking.com, Airbnb o altri portali. Le prenotazioni dei canali esterni devono essere riportate manualmente nel planning.'],
  ['Serve installare un programma?','Nuvia si usa dal browser con una connessione Internet. Nei browser compatibili puoi aggiungere l’icona alla schermata Home o installare l’app web. Non serve un APK.'],
- ['Le immagini mostrano dati di clienti?','Le schermate riprendono l’app attuale con dati fittizi. La visita guidata serve a presentare le funzioni e non è un account operativo condiviso.']
 ];
 const faq=`<section class="section" id="faq"><div class="wrap faq"><div class="section-label">Domande frequenti</div><h2 class="section-title">Prima di iniziare.</h2>${questions.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div></section>`;
 const scenes=[
